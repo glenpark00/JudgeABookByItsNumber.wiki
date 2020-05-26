@@ -1,0 +1,5 @@
+- [ ] API Queries: Successfully query the Google Books API for book information and search results, and the Goodreads API for book ratings
+- [ ] Bookshelf: Create a bookshelf visual interface that users can interact with (i.e. picking books off the shelf)
+- [ ] Book Display: Implement a pop up bookshelf that will have data analysis and book information in its pages
+- [ ] Data charts and graphs: Each book should have a set of charts for various categories, such as comparisons based on genre or year of release
+- [ ] Search functionality: Allow users to search a book by its ISBN and bring up statistics about it compared to similar books
